@@ -1,0 +1,69 @@
+.card {
+  width: calc(33.33% - 13.33px);
+  box-shadow: 2px 8px 16px 0px #c2c6d00f;
+  background-color: #ffffff;
+  border: 1px solid #f2f6fa;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 0px 0px 10px 10px;
+}
+
+.box {
+  padding: 50px 44px;
+}
+
+.card img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0px;
+}
+
+.card .box h2 {
+  font-weight: 700;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 143%;
+  letter-spacing: 0%;
+  color: #2e363e;
+}
+
+.card .box p {
+  font-weight: 400;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #2e363e;
+  margin-top: 12px;
+}
+
+.card .box span {
+  font-weight: 500;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #434b53;
+  margin-top: 24px;
+display: block;
+}
+
+.card .box button {
+  margin-top: 14px;
+  display: block;
+  background-color: #fed84c;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 152%;
+  padding: 20px 40px;
+  border-radius: 8px;
+  border: none;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: #2E363E;
+}
